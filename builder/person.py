@@ -93,7 +93,8 @@ class Person(BasePerson):
     def brow(self, action, act_word="眉を顰める", with_act=True, with_sub=False):
         return self.feel(action, act_word, with_act, with_sub)
 
-    def call(self, action, act_word="呼ぶ", with_act=True, with_sub=False):
+    def call(self, action, act_word='呼ぶ', with_act=True, with_sub=False):
+        """TODO: Implement this function"""
         return self.speak(action, act_word, with_act, with_sub)
 
     def check(self, action, act_word="確認する", with_act=True, with_sub=False):
