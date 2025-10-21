@@ -82,13 +82,14 @@ class Title(Act):
         title (str): a title string.
         info (str, optional): a short description.
     """
-    def __init__(self, title, info="nothing"):
+    def __init__(self, title, info='nothing'):
         """
         Args:
             title (str): a title string.
             info (str, optional): a short description.
         """
-        super().__init__(Subject(title, info), ActType.SYMBOL, Behavior.DISPLAY, title)
+        self.title = title
+        self.info = info
 
 
 class BasePerson(Subject):
