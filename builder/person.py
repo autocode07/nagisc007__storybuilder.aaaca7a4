@@ -44,8 +44,9 @@ class Person(BasePerson):
     def hear(self, action, act_word="聞く", with_act=True, with_sub=False):
         return Act(self, ActType.ACT, Behavior.HEAR, action, act_word, with_act, with_sub)
 
-    def move(self, action, act_word="動く", with_act=True, with_sub=False):
-        return Act(self, ActType.ACT, Behavior.MOVE, action, act_word, with_act, with_sub)
+    def move(self, action, act_word='動く', with_act=True, with_sub=False):
+        """TODO: Implement this function"""
+        pass
 
     def open(self, action, act_word="開く", with_act=True, with_sub=False):
         return Act(self, ActType.ACT, Behavior.OPEN, action, act_word, with_act, with_sub)
