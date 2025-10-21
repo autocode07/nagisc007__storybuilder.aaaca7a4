@@ -50,8 +50,9 @@ class Person(BasePerson):
     def open(self, action, act_word="開く", with_act=True, with_sub=False):
         return Act(self, ActType.ACT, Behavior.OPEN, action, act_word, with_act, with_sub)
 
-    def punch(self, action, act_word="殴る", with_act=True, with_sub=False):
-        return Act(self, ActType.ACT, Behavior.PUNCH, action, act_word, with_act, with_sub)
+    def punch(self, action, act_word='殴る', with_act=True, with_sub=False):
+        """TODO: Implement this function"""
+        return self.act.action(action, act_word, with_act, with_sub)
 
     def remember(self, action, act_word="思い出す", with_act=True, with_sub=False):
         return Act(self, ActType.THINK, Behavior.REMEMBER, action, act_word, with_act, with_sub)
